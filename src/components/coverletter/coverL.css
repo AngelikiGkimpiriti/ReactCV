@@ -1,0 +1,43 @@
+/* CoverLetter.css */
+
+.cover-letter {
+  max-width: 720px;              /* ideal reading width */
+  margin: 4rem auto;             /* center on page */
+  padding: 0 1.5rem;
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont,
+               "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  color: #1f2933;                /* dark neutral */
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* Paragraph spacing */
+.cover-letter p {
+  margin-bottom: 1.25rem;
+}
+
+/* Opening & closing spacing */
+.cover-letter p:first-child {
+  margin-top: 0;
+}
+
+.cover-letter p:last-child {
+  margin-bottom: 0;
+}
+
+/* Signature */
+.cover-letter strong {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+/* Responsive adjustment */
+@media (max-width: 600px) {
+  .cover-letter {
+    margin: 2rem auto;
+    font-size: 0.95rem;
+  }
+}

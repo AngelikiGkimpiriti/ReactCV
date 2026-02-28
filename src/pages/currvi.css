@@ -1,0 +1,40 @@
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: #B1B2FF;
+}
+
+.cont{
+  
+    display:grid;
+    grid-template-rows: 1fr 1fr;
+     gap: 1.5rem;
+    width: 90vw;
+  max-width: 1200px;
+   padding:1% 20%;
+    margin:5% auto;
+    
+}
+
+.a{
+   
+}
+
+.b{
+    
+}
+
+.c{
+  margin:37px 0px;
+    
+}
+
+.d{
+     display:grid;
+    grid-template-columns:50% 50% ;
+    
+}
